@@ -6,7 +6,8 @@ import {
   LayoutGrid, 
   BookOpen, 
   GraduationCap, 
-  Server
+  Server,
+  Headset
 } from 'lucide-react';
 import { AccessTool, Category } from './types';
 
@@ -75,6 +76,16 @@ export const ACCESS_TOOLS: AccessTool[] = [
   },
 
   // KNOWLEDGE
+  {
+    id: 'suporte-senior',
+    title: 'Suporte Senior',
+    description: 'Central de atendimento para abertura e acompanhamento de chamados técnicos na Senior.',
+    url: 'https://suporte.senior.com.br/',
+    category: Category.KNOWLEDGE,
+    icon: Headset,
+    colorClass: 'text-emerald-400 group-hover:text-emerald-300',
+    badge: 'Atendimento'
+  },
   {
     id: 'docs',
     title: 'Documentação Senior',

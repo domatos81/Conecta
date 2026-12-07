@@ -1,5 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { Search, Globe, Menu, X, Bell, Lock } from 'lucide-react';
+import { Search, Globe, Menu, X, Bell, Lock, Headset, ExternalLink } from 'lucide-react';
 import { ACCESS_TOOLS, LOGOS } from './constants';
 import { AccessCard } from './components/AccessCard';
 import { NewsFeed } from './components/NewsFeed';
@@ -129,8 +129,18 @@ function App() {
               </div>
             </div>
 
-            {/* User/Date info (Mock) */}
-            <div className="hidden md:flex items-center gap-6 text-sm text-slate-400">
+            {/* User/Date info & Quick Support */}
+            <div className="hidden md:flex items-center gap-5 text-sm text-slate-400">
+              <a
+                href="https://suporte.senior.com.br/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 hover:bg-emerald-500/20 hover:border-emerald-400 hover:text-emerald-200 font-medium transition-all"
+              >
+                <Headset size={16} />
+                <span>Suporte Senior</span>
+                <ExternalLink size={13} className="opacity-75" />
+              </a>
               <button className="relative p-2 text-slate-400 hover:text-white transition-colors">
                 <Bell size={20} />
                 <span className="absolute top-1 right-1 w-2 h-2 bg-conecta-cyan rounded-full"></span>
@@ -168,6 +178,18 @@ function App() {
                 onChange={(e) => setSearchTerm(e.target.value)}
               />
             </div>
+            <a
+              href="https://suporte.senior.com.br/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-between w-full px-4 py-2.5 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 font-medium"
+            >
+              <span className="flex items-center gap-2">
+                <Headset size={18} />
+                Suporte Senior
+              </span>
+              <ExternalLink size={15} />
+            </a>
           </div>
         )}
       </header>
@@ -187,6 +209,25 @@ function App() {
                   Centralize suas operações. Acesse todas as ferramentas Senior, gestão de usuários e documentação em um único lugar.
                 </p>
               </div>
+              <a
+                href="https://suporte.senior.com.br/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center gap-3.5 px-5 py-3.5 rounded-xl bg-gradient-to-r from-emerald-500/15 to-conecta-cyan/15 border border-emerald-500/40 hover:border-emerald-400 text-white shadow-lg shadow-emerald-500/10 hover:shadow-emerald-500/20 hover:-translate-y-0.5 transition-all shrink-0"
+              >
+                <div className="p-2.5 rounded-lg bg-emerald-500/20 text-emerald-300 group-hover:scale-105 transition-transform">
+                  <Headset size={22} />
+                </div>
+                <div className="text-left">
+                  <span className="block text-sm font-bold text-white group-hover:text-emerald-300 transition-colors">
+                    Portal Suporte Senior
+                  </span>
+                  <span className="block text-xs text-slate-300">
+                    Abrir ou acompanhar chamados
+                  </span>
+                </div>
+                <ExternalLink size={16} className="text-slate-400 group-hover:text-emerald-300 group-hover:translate-x-0.5 transition-all ml-1" />
+              </a>
             </div>
             
             {/* News Feed Section */}
@@ -238,7 +279,14 @@ function App() {
             <span className="text-slate-500 text-sm">© {new Date().getFullYear()} Grupo Terca / Zilli. Todos os direitos reservados.</span>
           </div>
           <div className="flex items-center gap-6 text-slate-600 text-sm">
-             <a href="#" className="hover:text-conecta-cyan transition-colors">Suporte TI</a>
+             <a
+               href="https://suporte.senior.com.br/"
+               target="_blank"
+               rel="noopener noreferrer"
+               className="hover:text-conecta-cyan transition-colors"
+             >
+               Suporte Senior
+             </a>
              <a href="#" className="hover:text-conecta-cyan transition-colors">Política de Privacidade</a>
              <button 
                onClick={() => setIsLoginOpen(true)}
